@@ -20,12 +20,12 @@
 
 *  Sebelum memulai lebih lanjut untuk membuat aplikasi, terlebih dahulu kita harus paham struktur file pada Angular. Struktur file pada Angular adalah 
    sebagai berikut.
-   * app-routing-module.ts untuk mengatur navigasi.
-   * app.component.css untuk membuat style desain user interface
-   * app.component.html untuk membuat desain user interface.
-   * app.component.spec.ts
-   * app.component.ts untuk menuliskan perintah-perintah program termasuk algoritma.
-   * app.module.ts adalah file utama aplikasi untuk mengatur library-libary yang digunakan termasuk mengatur routing dan component yang digunakan.
+   * **app-routing-module.ts** untuk mengatur navigasi.
+   * **app.component.css** untuk membuat style desain user interface
+   * **app.component.html** untuk membuat desain user interface.
+   * **app.component.spec.ts**
+   * **app.component.ts** untuk menuliskan perintah-perintah program termasuk algoritma.
+   * **app.module.ts** adalah file utama aplikasi untuk mengatur library-libary yang digunakan termasuk mengatur routing dan component yang digunakan.
 
 * **Memasang Template**
   * Menambahkan material desain ke dalam project Angular dengan perintah **ng add @angular/material**, untuk material desain dapat diakses melalui 
@@ -83,7 +83,13 @@
 
     ![13](https://user-images.githubusercontent.com/62317240/88275338-6d462480-cd07-11ea-882c-bec284d837dc.PNG)
 
+  * Ketikkan perintah ng serve pada CMD untuk mengecek apakah ada script code yang error, jika muncul seperti gambar berikut maka berhasil di compiling.
+
+    ![20](https://user-images.githubusercontent.com/62317240/88405059-ef624600-cdf8-11ea-8b48-aba968b1efad.PNG)
+
   * Bukalah browser dan tampilan pada **localhost:4200** seperti gambar berikut.
+
+    ![31](https://user-images.githubusercontent.com/62317240/88405240-27698900-cdf9-11ea-8e55-d25d3d497cd5.PNG)
 
 * **Dialog Penambahan Produk**
   * Tambahkan modul _MatDialog_, _MatFormField_, dan _MatInput_ pada file **app.module.ts**.
@@ -102,9 +108,7 @@
 
   * Membuat desain HTML untuk menambahkan produk baru. Pada file **tambah-produk/tambah-produk.component.html** buatlah kode HTML berikut.
 
-    ![19](https://user-images.githubusercontent.com/62317240/88354996-09fed580-cd8d-11ea-8a9b-2d00662392a3.PNG)
-   
-    ![20](https://user-images.githubusercontent.com/62317240/88355000-0d925c80-cd8d-11ea-9500-f7aa06428106.PNG)
+    ![19](https://user-images.githubusercontent.com/62317240/88404800-9397bd00-cdf8-11ea-9a03-d1f5bbe7d427.PNG)
 
   * Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file **app.component.ts**.
 
@@ -117,6 +121,8 @@
 
   * Bukalah browser dan tampilan pada **localhost:4200** seperti gambar berikut.
 
+    ![32](https://user-images.githubusercontent.com/62317240/88405387-626bbc80-cdf9-11ea-816d-6e211fbc5be2.PNG)
+
 * Dialog Detail Produk
   * Buatlah komponen baru dengan menuliskan perintah berikut ini **ng generate component detail-produk** pada CMD.
 
@@ -124,7 +130,7 @@
 
   * Tambahkan kode HTML berikut ini pada file **detail-alamat.component.html** seperti gambar berikut.
 
-    ![23](https://user-images.githubusercontent.com/62317240/88357679-5864a200-cd96-11ea-90f3-9c00114b322f.PNG)
+    ![23](https://user-images.githubusercontent.com/62317240/88402900-f471c600-cdf5-11ea-8ed4-073b32669997.PNG)
 
   * Tambahkan komponen **DetailProdukComponent** pada **EntryComponents** dalam file **app.module.ts**.
 
@@ -132,11 +138,16 @@
 
   * Tambahkan juga komponen **DetailProdukComponent** pada file **app.component.ts** dan buat juga fungsi untuk membuka dialog seperti gambar berikut.
 
-    ![25](https://user-images.githubusercontent.com/62317240/88359743-00319e00-cd9e-11ea-9f3e-35d7b7bc0145.PNG)
+    ![25](https://user-images.githubusercontent.com/62317240/88391692-e6677980-cde4-11ea-9802-8a67d12ad3a2.PNG)
 
   * Kemudian panggil fungsi detailProduk() melalui tombol **DETAIL** pada list menu di file **app.component.html**.
 
     ![26](https://user-images.githubusercontent.com/62317240/88360366-97e3bc00-cd9f-11ea-8322-02ed003eacae.PNG)
+
+  * Bukalah browser lalu ketikkan **localhost:4200**, setelah itu klik titik tiga di sebelah kanan lalu klik pada **Detail** maka akan muncul tampilan 
+    seperti gambar berikut.
+
+    ![33](https://user-images.githubusercontent.com/62317240/88405812-fdfd2d00-cdf9-11ea-8db1-1ef37e8e3cc3.PNG)
 
 * **Membuat Dialog Konfirmasi Hapus Data**
   * Membuat komponen **dialog-konfirmasi** menggunakan perintah **ng g c dialog-konfirmasi**. Perintah ini adalah shortcut untuk membuat komponen baru 
@@ -149,7 +160,36 @@
 
     * Pada file **app.module.ts**
 
-      
+      ![27](https://user-images.githubusercontent.com/62317240/88391227-f9c61500-cde3-11ea-80c9-a95e15c0a6cd.PNG)
+
+    * Pada file **app.component.ts**
+
+      ![28](https://user-images.githubusercontent.com/62317240/88392987-2f203200-cde7-11ea-90bd-948d56fe8c7a.PNG)
+
+  * Tambahkan kode HTML pada file **dialog-konfirmasi.html**.
+
+    ![29](https://user-images.githubusercontent.com/62317240/88393471-df8e3600-cde7-11ea-83ac-561c8e83ae70.PNG)
+
+  * Menambahkan fungsi **konfirmasiHapus()** pada file **app.component.html** untuk memanggil tindakan hapus saat pengguna menekan tombol **Delete** 
+    seperti berikut.
+
+    ![34](https://user-images.githubusercontent.com/62317240/88407441-51707a80-cdfc-11ea-892e-467cc09a4c02.PNG)
+
+  * Menambahkan fungsi **konfirmasi()** pada file **dialog-konfirmasi.component.ts** untuk memberikan nilai _true_ saat pengguna menekan tombol **Ya, 
+    Hapus!**.
+
+    ![30](https://user-images.githubusercontent.com/62317240/88393859-9a1e3880-cde8-11ea-89e1-745757ebf4d4.PNG)
+
+  * Bukalah browser lalu ketikkan **localhost:4200**, kemudian klik titik tiga disebelah kanan dan klik pada **Delete** maka akan muncul tampilan atau 
+    alert seperti gambar berikut.
+
+    ![35](https://user-images.githubusercontent.com/62317240/88407548-749b2a00-cdfc-11ea-9c25-3229485c5cf6.PNG)
+
+
+    
+ 
+    
+    
  
 
     
