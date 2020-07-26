@@ -1,6 +1,6 @@
 # Langkah-Langkah
 
-## 1. Membuat Aplikasi Buku Produk
+## 1. Membuat Aplikasi Angular
 
 * Pastikan PC/Komputer sudah terinstall **NodeJS** dan **Angular**.
 
@@ -8,15 +8,15 @@
   pertanyaan **Would you like to add Angular routing? (y/N)** maka ketik **y** lalu **enter**, untuk membuat Angular Routing yang berfungsi untuk 
   mengatur navigasi halaman.
 
-* Kemudian akan muncul pertanyaan **Which stylesheet format would you like to use?** maka pilihlah CSS untuk membuat pengaturan style desain menggunakan 
-  CSS.
+* Kemudian akan muncul pertanyaan **Which stylesheet format would you like to use?** maka pilihlah **CSS** untuk membuat pengaturan style desain 
+  menggunakan **CSS**.
 
-  ![1](https://user-images.githubusercontent.com/62317240/88265992-a1feaf80-ccf8-11ea-929f-627b924f8505.PNG)
+  ![1](https://user-images.githubusercontent.com/62317240/88475697-8eec1980-cf5c-11ea-937e-cfd3bc630078.PNG)
 
 * Setelah itu masuk kedalam folder aplikasi Angular dengan menuliskan perintah **cd project-uas** dan untuk menjalankan project maka ketiklah perintah 
-  **ng serve** lalu ketik **y** seperti pada gambar berikut.
+  **ng s --open** atau bisa juga **ng serve** lalu ketik **y** seperti pada gambar berikut.
 
-  ![2](https://user-images.githubusercontent.com/62317240/88266670-c60ec080-ccf9-11ea-8935-8d4362145bf5.PNG)
+  ![2](https://user-images.githubusercontent.com/62317240/88475800-631d6380-cf5d-11ea-8e00-aa5a4bde3b72.PNG)
 
 *  Sebelum memulai lebih lanjut untuk membuat aplikasi, terlebih dahulu kita harus paham struktur file pada Angular. Struktur file pada Angular adalah 
    sebagai berikut.
@@ -32,8 +32,159 @@
     **http://material.angular.io**. Jika server sebelumnya masih berjalan, tekan **Ctrl+C** untuk menghentikan server Angular yang berjalan dan prosesnya 
     seperti gambar berikut ini.
 
-    ![3](https://user-images.githubusercontent.com/62317240/88267439-0ae72700-ccfb-11ea-9c33-7f25a0116ee3.PNG)
+    ![42](https://user-images.githubusercontent.com/62317240/88475835-b8f20b80-cf5d-11ea-8f13-f6f9f9b25cbe.PNG)
 
+* **Membuat Modul**
+  * Sesuai dengan desain aplikasi yang akan dibuat maka akan terdapat dua modul yaitu :
+    * AppModule (sudah dibuat secara default)
+    * AplikasiProdukModule
+
+  * Untuk membuat module tersebut jalankan perintah berikut **ng g module aplikasi-produk**.
+
+    ![37](https://user-images.githubusercontent.com/62317240/88475952-bd6af400-cf5e-11ea-9fae-3d4491da2c47.PNG)
+
+  * File-file yang dibuat setelah menjalankan perintah diatas adalah sebagai berikut.
+
+    ![38](https://user-images.githubusercontent.com/62317240/88475997-f7d49100-cf5e-11ea-81e3-503270eebcf6.PNG)
+
+* **Membuat Halaman Baru**
+  * Pertama buatlah halaman login dimana ini berfungsi untuk mengatur ke halaman mana pengguna akan diarahkan. Halaman login ter-registrasi dalam modul 
+    **AppModule**. Jalankan perintah **ng g c login** sebagai berikut.
+
+    ![39](https://user-images.githubusercontent.com/62317240/88476103-d6c07000-cf5f-11ea-910c-93601ea012a5.PNG)
+
+  * Perintah diatas menghasilkan struktur file sebagai berikut.
+
+    ![40](https://user-images.githubusercontent.com/62317240/88476113-f788c580-cf5f-11ea-8324-8d7dc1dd07be.PNG)
+
+  * Selanjutnya kita akan membuat halaman baru untuk halaman utama **aplikasi-produk**. Jalankan perintah **ng g c aplikasi-produk** sebagai berikut.
+
+    ![41](https://user-images.githubusercontent.com/62317240/88476144-4c2c4080-cf60-11ea-9d57-ac45c472f113.PNG)
+
+  * Perintah diatas akan membuat komponen baru yang secara otomatis akan masuk kedalam modul **AplikasiProdukModule**. Sesuai dengan desain yang akan 
+    dibuat, terdapat dua halaman untuk aplikasi-produk yaitu tambah-produk dan detail-produk. Jalankan perintah sebagai berikut.
+
+    * Untuk tambah-produk ketikkan perintah **ng g c aplikasi-produk/tambah-produk**.
+
+      ![14](https://user-images.githubusercontent.com/62317240/88476198-cbba0f80-cf60-11ea-8ef9-c4dac067c384.PNG)
+
+    * Untuk detail-produk ketikkan perintah **ng g c aplikasi-produk/detail-produk**.
+
+      ![15](https://user-images.githubusercontent.com/62317240/88476196-c9f04c00-cf60-11ea-8da5-1c60d602fbea.PNG)
+
+    * File yang dihasilkan oleh dua perintah diatas adalah sebagai berikut.
+
+      ![43](https://user-images.githubusercontent.com/62317240/88476258-408d4980-cf61-11ea-9dcf-d7b0e6948f2e.PNG)
+
+* Karena kita menggunakan beberapa modul dalam aplikasi ini, maka kita perlu membuat file khusus untuk memasang material desain yang nantinya dapat di 
+  masukkan kedalam modul-modul yang kita buat. Tujuannya adalah agar kita tidak menyisipkan perintah import yang terlalu banyak dan berulang-ulang.
+  * Buatlah folder dalam **app** dengan nama **material** lalu didalamnya buatlah file bernama **material.ts** dan isi dengan kode berikut.
+
+    ![44](https://user-images.githubusercontent.com/62317240/88476353-f0fb4d80-cf61-11ea-8d76-b3b8cd3b4353.PNG)  
+
+    ![45](https://user-images.githubusercontent.com/62317240/88476348-e8a31280-cf61-11ea-915e-c9818c832cc2.PNG)
+
+  * Berikutnya buka file **app.module.ts** dan import modul-modul material design.
+
+    ![46](https://user-images.githubusercontent.com/62317240/88476452-a201e800-cf62-11ea-993a-d9382ce96bfe.PNG)
+
+  * Baris tambahan pada kode diatas adalah memasukkan variabel **MaterialDesign** kedalam **AppModule**. Lakukan hal serupa untuk modul 
+    **AplikasiProdukModule** agar komponen-komponen material desain dapat berjalan disemua halaman.
+
+      ![59](https://user-images.githubusercontent.com/62317240/88477076-4c7c0a00-cf67-11ea-909b-8449eec458ca.PNG)
+
+* **Mengatur Router**
+  * Tahap berikutnya adalah mengatur routing untuk semua halaman. Setiap aplikasi dijalankan maka sebenarnya secara default akan mengarah ke halaman 
+    **app.component.ts**. Oleh sebab itu, file HTML terkait yakni **app.component.html** akan menjadi kontainer utama aplikasi. Sehingga dalam file 
+    tersebut harus dimasukkan **<router-outlet>** yang digunakan sebagai sarana untuk menampilkan halaman-halaman lain.
+
+    ![48](https://user-images.githubusercontent.com/62317240/88479031-a7692d80-cf76-11ea-8b50-c2f4f0c3cb9b.PNG)
+
+  * Kemudian buka file **app.routing-module.ts** dan sesuaikan kode menjadi seperti berikut.
+
+    ![49](https://user-images.githubusercontent.com/62317240/88479069-ed25f600-cf76-11ea-86f1-ae748f7e1f3a.PNG)
+
+  * Halaman akan diarahkan ke path **login** jika tidak ada path yang terdeteksi. Sementara itu, path **login** akan mengarah ke komponen 
+    **LoginComponent**. Sehingga secara default halaman yang terbuka adalah halaman login. Karena router ini dimasukkan dalam module **AppModule** maka 
+    itu artinya halaman **login.component.html** akan ditampilkan didalam **<router-outlet>** yang berada didalam **app.component.ts**. Jalankan aplikasi 
+    maka muncul tampilan berikut.
+
+    ![50](https://user-images.githubusercontent.com/62317240/88479333-8a355e80-cf78-11ea-8a4e-c90290d8ae34.PNG)
+
+* **Mengatur Router Aplikasi Produk**
+  * Buka file **app-routing.module.ts** dan sesuaikan kode menjadi seperti berikut.
+
+    ![51](https://user-images.githubusercontent.com/62317240/88479534-f2387480-cf79-11ea-9596-c004bb6688fd.PNG)
+
+    Terdapat tambahan **loadChildren** yang berfungsi untuk menghubungkan sebuah path dengan modul lain yakni **AplikasiProdukModule**. Artinya, jika 
+    path **/aplikasi-produk** aktif maka modul **AplikasiProdukModule** juga akan aktif.
+
+  * Berikutnya kita perlu untuk menambahkan router pada **AplikasiProdukModule**. Buka file **aplikasi-produk/aplikasi-produk.module.ts** dan sesuaikan 
+    kode seperti berikut.
+
+    ![60](https://user-images.githubusercontent.com/62317240/88479752-a2f34380-cf7b-11ea-9839-a4cb0c52478c.PNG)
+
+    Path diatas tidak didefinisikan khusus sehingga path untuk mengaktifkan **AplikasiProdukModule** adalah /aplikasi-produk. 
+
+  * Berikutnya adalah mengarahkan halaman default untuk aplikasi Produk dengan halaman Tambah Produk dan Detail Produk. Update file **aplikasi- 
+    produk.module.ts** menjadi seperti berikut.
+
+    ![61](https://user-images.githubusercontent.com/62317240/88480230-f3b86b80-cf7e-11ea-9737-c21425946239.PNG)
+ 
+  * Update file **aplikasi-produksi.component.html** dengan kode berikut.
+
+    ![5](https://user-images.githubusercontent.com/62317240/88481446-c0c5a600-cf85-11ea-88ab-6f720225ad27.PNG)
+
+  * Jalankan aplikasi dengan mengakses path **localhost:4200/aplikasi-produk** maka akan muncul tampilan berikut.
+
+    ![62](https://user-images.githubusercontent.com/62317240/88481799-bdcbb500-cf87-11ea-8a1a-4aa8eab64c4d.PNG)
+
+* **Membuat Desain UI Login**
+  * Bagian ini membahas tentang teknik impelentasi desain UI menggunakan material design. Bukalah file **login.component.ts** dan sesuaikan kode menjadi 
+    seperti berikut.
+
+    ![53](https://user-images.githubusercontent.com/62317240/88483601-13598f00-cf93-11ea-8778-82aad1463497.PNG)
+
+  * Berikutnya bukalah file **login.component.html** lalu isilah dengan kode seperti berikut.
+
+    ![54](https://user-images.githubusercontent.com/62317240/88483655-71867200-cf93-11ea-9b67-3e6ab189e4b3.PNG)
+
+  * Jangan lupa untuk menambahkan modul **FormsModule** pada **app.module.ts** agar **[(ngModel)]** dapat berjalan.
+
+    ![55](https://user-images.githubusercontent.com/62317240/88483675-a72b5b00-cf93-11ea-9796-a7e2ac9da88c.PNG)
+
+  * Hasil perubahan kode diatas adalah sebagai berikut.
+
+    ![57](https://user-images.githubusercontent.com/62317240/88483799-739d0080-cf94-11ea-94c2-f00a49c2e073.PNG)
+
+  * Coba ketikkan **admin** pada kolom **username** dan password sembarang lalu klik **MASUK**. Maka akan otomatis diarahkan ke halaman **Aplikasi 
+    Produk**.
+
+    ![63](https://user-images.githubusercontent.com/62317240/88484114-94665580-cf96-11ea-85c2-a8e6351d96f9.PNG)
+
+* **Desain UI Aplikasi Produk**
+  * Bukalah file **aplikasi-produk.component.html** kemudian isi dengan kode berikut. 
+
+    ![13](https://user-images.githubusercontent.com/62317240/88486463-d946b800-cfa7-11ea-930c-20f0112dde99.PNG)
+
+  * Bukalah file **apliaksi-produk.component.css** dan isi dengan kode berikut.
+
+    ![11](https://user-images.githubusercontent.com/62317240/88484873-2f156300-cf9c-11ea-93f0-2afb4076fd83.PNG)
+
+  * Pastikan anda sudah melakukan import variabel **MaterialDesign** dan memasangnya pada **aplikasi-produk.module.ts** seperti pada langkah memasang UI 
+    design di **Aplikasi Produk** langkah sebelumnya.
+
+  * Bukalah browser lalu ketikkan **localhost:4200/aplikas-produk** maka akan menghasilkan tampilan seperti berikut dengan penambahan kode di langkah 
+    sebelumnya.
+
+    ![64](https://user-images.githubusercontent.com/62317240/88486056-16f61180-cfa5-11ea-8462-9589dd0a5a73.PNG)
+
+  * 
+
+    
+    
+    
+    
 * **Memasang Komponen UI Framework ke dalam Aplikasi** 
   * Memasukkan modul suatu komponen material desain kedalam modul **app.module.ts** dengan cara membuka file **app.module.ts** pada **Visual Code** lalu 
     import komponen modul material desain seperti pada script program berikut.
