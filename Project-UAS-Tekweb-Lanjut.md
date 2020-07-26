@@ -89,7 +89,8 @@
     ![46](https://user-images.githubusercontent.com/62317240/88476452-a201e800-cf62-11ea-993a-d9382ce96bfe.PNG)
 
   * Baris tambahan pada kode diatas adalah memasukkan variabel **MaterialDesign** kedalam **AppModule**. Lakukan hal serupa untuk modul 
-    **AplikasiProdukModule** agar komponen-komponen material desain dapat berjalan disemua halaman.
+    **AplikasiProdukModule** agar komponen-komponen material desain dapat berjalan disemua halaman. Tambahkan **entryComponents** dengan 
+    **TambahProdukComponent** dan **DetailProdukComponent**.
 
       ![59](https://user-images.githubusercontent.com/62317240/88477076-4c7c0a00-cf67-11ea-909b-8449eec458ca.PNG)
 
@@ -163,178 +164,200 @@
     ![63](https://user-images.githubusercontent.com/62317240/88484114-94665580-cf96-11ea-85c2-a8e6351d96f9.PNG)
 
 * **Desain UI Aplikasi Produk**
-  * Bukalah file **aplikasi-produk.component.html** kemudian isi dengan kode berikut. 
-
-    ![13](https://user-images.githubusercontent.com/62317240/88486463-d946b800-cfa7-11ea-930c-20f0112dde99.PNG)
-
   * Bukalah file **apliaksi-produk.component.css** dan isi dengan kode berikut.
 
     ![11](https://user-images.githubusercontent.com/62317240/88484873-2f156300-cf9c-11ea-93f0-2afb4076fd83.PNG)
 
+  * Membuat desain card pada file **aplikasi-produk.component.html**. Gambar pada matListAvatar mengarah pada folder **src/assets**. Oleh sebab itu perlu 
+    menambahkan gambar dengan nama **produk.png** agar gambar tersebut muncul sebagai avatar pada list yang dibuat. Setalah itu tambahkan menu 
+    **Detail**, **Edit** dan **Delete** dengan kode seperti berikut.
+
+    ![13](https://user-images.githubusercontent.com/62317240/88486463-d946b800-cfa7-11ea-930c-20f0112dde99.PNG)    
+
   * Pastikan anda sudah melakukan import variabel **MaterialDesign** dan memasangnya pada **aplikasi-produk.module.ts** seperti pada langkah memasang UI 
     design di **Aplikasi Produk** langkah sebelumnya.
 
-  * Bukalah browser lalu ketikkan **localhost:4200/aplikas-produk** maka akan menghasilkan tampilan seperti berikut dengan penambahan kode di langkah 
-    sebelumnya.
-
-    ![64](https://user-images.githubusercontent.com/62317240/88486056-16f61180-cfa5-11ea-8462-9589dd0a5a73.PNG)
-
-  * 
-
-    
-    
-    
-    
-* **Memasang Komponen UI Framework ke dalam Aplikasi** 
-  * Memasukkan modul suatu komponen material desain kedalam modul **app.module.ts** dengan cara membuka file **app.module.ts** pada **Visual Code** lalu 
-    import komponen modul material desain seperti pada script program berikut.
-
-    ![4](https://user-images.githubusercontent.com/62317240/88268430-a4fb9f00-ccfc-11ea-9663-b56dffbd16b8.PNG)
-
-* Modul komponen Toolbar telah di import pada tahap pertama. Selanjutnya adalah men-import komponen material desain kedalam file **app.component.html** 
-  (buka melalui **Visual Code**). Hapus semua script pada file tersebut dan ganti dengan komponen toolbar seperti pada script program berikut.
-
-  ![5](https://user-images.githubusercontent.com/62317240/88268787-2fdc9980-ccfd-11ea-8cda-b914e8bd1c15.PNG)
-
-* **Membuat Toolbar**
-  * Bukalah file **app.component.css** pada **Visual Code** lalu tambahkan script seperti berikut.
-
-    ![6](https://user-images.githubusercontent.com/62317240/88269182-c3ae6580-ccfd-11ea-8a46-cc29da96bc79.PNG)
-
-  * Menambahkan didalam modul yaitu komponen Button pada file **app.module.ts** seperti gambar berikut. 
-
-    ![7](https://user-images.githubusercontent.com/62317240/88269612-8b5b5700-ccfe-11ea-9445-aa3f70cd0b7a.PNG)
-
-  * Menambahkan komponen Button pada file **app.component.html** didalam Toolbar seperti gambar berikut.
-
-    ![8](https://user-images.githubusercontent.com/62317240/88269927-10467080-ccff-11ea-940c-f254eaa97a29.PNG)
-
-* **Membuat Card Daftar Produk** 
-  * Card daftar produk digunakan untuk menampilkan data produk. Komponen yang dugunakan adalah Card, List, Icon, dan Button. Memasukkan komponen 
-    **Card**, **List**, dan **Icon** kedalam file **app.module.ts** seperti gambar berikut.
-
-    ![9](https://user-images.githubusercontent.com/62317240/88270265-8e0a7c00-ccff-11ea-94dc-c2b6fe02a4f6.PNG)
-
-  * Membuat desain card pada file **app.component.html**. Gambar pada matListAvatar mengarah pada folder **src/assets**. Oleh sebab itu perlu menambahkan 
-    gambar dengan nama **produk.png** agar gambar tersebut muncul sebagai avatar pada list yang dibuat.
-
-    ![10](https://user-images.githubusercontent.com/62317240/88272641-39690000-cd03-11ea-9448-89a54d7b93cd.PNG)
-
-  * Menambahkan CSS pada file **app.component.css.** _CSS .container_ akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px 
-    di atas dan bawah seperti gambar berikut.
-
-    ![11](https://user-images.githubusercontent.com/62317240/88272907-9ebcf100-cd03-11ea-9e80-b4a2e9ee3da3.PNG)
-
-* **Membuat List Menu**
-  * Menambahkan kode pada file **app.module.ts** seperti berikut.
-
-    ![12](https://user-images.githubusercontent.com/62317240/88273336-3e7a7f00-cd04-11ea-9785-bd2da0c2a783.PNG)
-
-  * Tambahkan kode pada file **app.component.html** seperti berikut.
-
-    ![13](https://user-images.githubusercontent.com/62317240/88275338-6d462480-cd07-11ea-882c-bec284d837dc.PNG)
-
-  * Ketikkan perintah ng serve pada CMD untuk mengecek apakah ada script code yang error, jika muncul seperti gambar berikut maka berhasil di compiling.
+  * Ketikkan perintah **ng serve** pada **CMD** untuk mengecek apakah ada script code yang error, jika muncul seperti gambar berikut maka berhasil di 
+    compiling.
 
     ![20](https://user-images.githubusercontent.com/62317240/88405059-ef624600-cdf8-11ea-8b48-aba968b1efad.PNG)
 
-  * Bukalah browser dan tampilan pada **localhost:4200** seperti gambar berikut.
+  * Bukalah browser lalu ketikkan **localhost:4200/aplikasi-produk** maka akan menghasilkan tampilan seperti berikut dengan penambahan kode di langkah 
+    sebelumnya.
 
-    ![31](https://user-images.githubusercontent.com/62317240/88405240-27698900-cdf9-11ea-8e55-d25d3d497cd5.PNG)
-
+    ![64](https://user-images.githubusercontent.com/62317240/88486886-31cb8480-cfab-11ea-8bb6-5c1dac189379.PNG)
+    
 * **Dialog Penambahan Produk**
-  * Tambahkan modul _MatDialog_, _MatFormField_, dan _MatInput_ pada file **app.module.ts**.
-
-    ![17](https://user-images.githubusercontent.com/62317240/88353975-a8893780-cd89-11ea-98eb-89dba6061082.PNG)
-
-  * Membuat component baru untuk membuat desain dialog. Melalui **CMD**, ketikkan perintah **ng generate component tambah-produk** seperti gambar 
-    berikut.
-
-    ![14](https://user-images.githubusercontent.com/62317240/88354166-4250e480-cd8a-11ea-91cc-650ef99dd713.PNG)
-
-  * Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada file **app.module.ts**. Lalu tambahkan komponen pada 
-    atribut **EntryComponents** yang ada pada file **app.module.ts** seperti gambar berikut.
-
-    ![18](https://user-images.githubusercontent.com/62317240/88354322-b7241e80-cd8a-11ea-87be-c4d888b436a8.PNG)
-
   * Membuat desain HTML untuk menambahkan produk baru. Pada file **tambah-produk/tambah-produk.component.html** buatlah kode HTML berikut.
 
-    ![19](https://user-images.githubusercontent.com/62317240/88404800-9397bd00-cdf8-11ea-9a03-d1f5bbe7d427.PNG)
+    ![18](https://user-images.githubusercontent.com/62317240/88487280-d77ff300-cfad-11ea-9edd-dfef8075d361.PNG)
 
-  * Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file **app.component.ts**.
+  * Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file **aplikasi-produk.component.ts**.
 
-    ![21](https://user-images.githubusercontent.com/62317240/88355456-d329bf00-cd8e-11ea-82f9-144d2ef0554e.PNG)
+    ![20](https://user-images.githubusercontent.com/62317240/88487302-14e48080-cfae-11ea-8f6c-87689c0c24da.PNG)
 
-  * Tambahkan perintah **(click)="tambahProduk()"** pada file **app.component.html** untuk memanggil fungsi **buatProduk()** yang sudah dibuat pada 
-    langkah sebelumnya.
+  * Tambahkan perintah **(click)="tambahProduk()"** pada file **aplikasi-produk.component.html** untuk memanggil fungsi **buatProduk()** yang sudah 
+    dibuat pada langkah sebelumnya.
 
-    ![22](https://user-images.githubusercontent.com/62317240/88355670-a5914580-cd8f-11ea-983b-241e7fe787a5.PNG)
+    ![21](https://user-images.githubusercontent.com/62317240/88487324-4e1cf080-cfae-11ea-899e-610988db4a03.PNG)
 
-  * Bukalah browser dan tampilan pada **localhost:4200** seperti gambar berikut.
+  * Bukalah browser dan tampilan pada **localhost:4200/aplikasi-produk** lalu klik pada **Tambah Produk** maka akan muncul seperti gambar berikut.
 
-    ![32](https://user-images.githubusercontent.com/62317240/88405387-626bbc80-cdf9-11ea-816d-6e211fbc5be2.PNG)
+    ![32](https://user-images.githubusercontent.com/62317240/88487387-cdaabf80-cfae-11ea-90c4-6d3fd829ec6f.PNG)
 
 * Dialog Detail Produk
-  * Buatlah komponen baru dengan menuliskan perintah berikut ini **ng generate component detail-produk** pada CMD.
-
-    ![15](https://user-images.githubusercontent.com/62317240/88355992-9bbc1200-cd90-11ea-9e2a-fcba233f58dd.PNG)
-
   * Tambahkan kode HTML berikut ini pada file **detail-alamat.component.html** seperti gambar berikut.
 
-    ![23](https://user-images.githubusercontent.com/62317240/88402900-f471c600-cdf5-11ea-8ed4-073b32669997.PNG)
+    ![22](https://user-images.githubusercontent.com/62317240/88487401-ee731500-cfae-11ea-9acd-ea60e3bac842.PNG)
 
-  * Tambahkan komponen **DetailProdukComponent** pada **EntryComponents** dalam file **app.module.ts**.
+  * Tambahkan juga komponen **DetailProdukComponent** pada file **aplikasi-produk.component.ts** dan buat juga fungsi untuk membuka dialog seperti gambar 
+    berikut.
 
-    ![24](https://user-images.githubusercontent.com/62317240/88357829-d628ad80-cd96-11ea-99a6-b572ae864cf5.PNG)
+    ![24](https://user-images.githubusercontent.com/62317240/88487418-1c585980-cfaf-11ea-93a6-e5531820c5a2.PNG)
 
-  * Tambahkan juga komponen **DetailProdukComponent** pada file **app.component.ts** dan buat juga fungsi untuk membuka dialog seperti gambar berikut.
+  * Kemudian panggil fungsi detailProduk() melalui tombol **DETAIL** pada list menu di file **aplikasi-produk.component.html**.
 
-    ![25](https://user-images.githubusercontent.com/62317240/88391692-e6677980-cde4-11ea-9802-8a67d12ad3a2.PNG)
+    ![25](https://user-images.githubusercontent.com/62317240/88487424-385bfb00-cfaf-11ea-856d-2db2cdf29d8c.PNG)
 
-  * Kemudian panggil fungsi detailProduk() melalui tombol **DETAIL** pada list menu di file **app.component.html**.
+  * Bukalah browser lalu ketikkan **localhost:4200/aplikasi-produk**, setelah itu klik titik tiga di sebelah kanan lalu klik pada **Detail** maka akan 
+    muncul tampilan seperti gambar berikut.
 
-    ![26](https://user-images.githubusercontent.com/62317240/88360366-97e3bc00-cd9f-11ea-8322-02ed003eacae.PNG)
-
-  * Bukalah browser lalu ketikkan **localhost:4200**, setelah itu klik titik tiga di sebelah kanan lalu klik pada **Detail** maka akan muncul tampilan 
-    seperti gambar berikut.
-
-    ![33](https://user-images.githubusercontent.com/62317240/88405812-fdfd2d00-cdf9-11ea-8db1-1ef37e8e3cc3.PNG)
+    ![33](https://user-images.githubusercontent.com/62317240/88487450-66d9d600-cfaf-11ea-8fb0-c1aaff524a43.PNG)
 
 * **Membuat Dialog Konfirmasi Hapus Data**
-  * Membuat komponen **dialog-konfirmasi** menggunakan perintah **ng g c dialog-konfirmasi**. Perintah ini adalah shortcut untuk membuat komponen baru 
-    pada Angular.
+  * Membuat komponen **dialog-konfirmasi** menggunakan perintah **ng g c aplikasi-produk/dialog-konfirmasi**. Perintah ini adalah shortcut untuk membuat 
+    komponen baru pada Angular.
 
-    ![16](https://user-images.githubusercontent.com/62317240/88360434-dd07ee00-cd9f-11ea-8ebb-fd5a3df3a219.PNG)
+    ![16](https://user-images.githubusercontent.com/62317240/88487469-8c66df80-cfaf-11ea-9648-f5e783968917.PNG)
 
-  * Menambahkan **DialogKonfirmasiComponent** pada atribut **entryComponents** pada file **app.module.ts**. Kemudian import komponen 
-    **DialogKonfirmasiComponent** pada file **app.component.ts** dan tambahkan fungsi untuk menampilkan dialog.
+  * Menambahkan **DialogKonfirmasiComponent** pada atribut **entryComponents** pada file **aplikasi-produk.module.ts**. Kemudian import komponen 
+    **DialogKonfirmasiComponent** pada file **aplikasi-produk.component.ts** dan tambahkan fungsi untuk menampilkan dialog.
 
-    * Pada file **app.module.ts**
+    * Pada file **aplikasi-produk.module.ts**.
 
-      ![27](https://user-images.githubusercontent.com/62317240/88391227-f9c61500-cde3-11ea-80c9-a95e15c0a6cd.PNG)
+      ![26](https://user-images.githubusercontent.com/62317240/88487501-c801a980-cfaf-11ea-9532-307e9fa36189.PNG)
 
-    * Pada file **app.component.ts**
+    * Pada file **aplikasi-produk.component.ts**.
 
-      ![28](https://user-images.githubusercontent.com/62317240/88392987-2f203200-cde7-11ea-90bd-948d56fe8c7a.PNG)
+      ![27](https://user-images.githubusercontent.com/62317240/88487500-c637e600-cfaf-11ea-8351-98b37737952d.PNG)
+
+    * Kode untuk fungsi untuk menampilkan dialog pada file **aplikasi-produk.component.ts**.
+
+      ![28](https://user-images.githubusercontent.com/62317240/88487566-858c9c80-cfb0-11ea-8b3c-e2e378b912aa.PNG)
 
   * Tambahkan kode HTML pada file **dialog-konfirmasi.html**.
 
-    ![29](https://user-images.githubusercontent.com/62317240/88393471-df8e3600-cde7-11ea-83ac-561c8e83ae70.PNG)
+    ![29](https://user-images.githubusercontent.com/62317240/88487576-b240b400-cfb0-11ea-9662-ba89d4956516.PNG)
 
-  * Menambahkan fungsi **konfirmasiHapus()** pada file **app.component.html** untuk memanggil tindakan hapus saat pengguna menekan tombol **Delete** 
-    seperti berikut.
+  * Menambahkan fungsi **konfirmasiHapus()** pada file **aplikasi-produk.component.html** untuk memanggil tindakan hapus saat pengguna menekan tombol 
+    **Delete** seperti berikut.
 
-    ![34](https://user-images.githubusercontent.com/62317240/88407441-51707a80-cdfc-11ea-892e-467cc09a4c02.PNG)
+    ![65](https://user-images.githubusercontent.com/62317240/88487630-1cf1ef80-cfb1-11ea-862e-4acbcd575713.PNG)
 
   * Menambahkan fungsi **konfirmasi()** pada file **dialog-konfirmasi.component.ts** untuk memberikan nilai _true_ saat pengguna menekan tombol **Ya, 
     Hapus!**.
 
-    ![30](https://user-images.githubusercontent.com/62317240/88393859-9a1e3880-cde8-11ea-89e1-745757ebf4d4.PNG)
+    ![30](https://user-images.githubusercontent.com/62317240/88487640-33984680-cfb1-11ea-9811-a5a8ad456f29.PNG)
 
-  * Bukalah browser lalu ketikkan **localhost:4200**, kemudian klik titik tiga disebelah kanan dan klik pada **Delete** maka akan muncul tampilan atau 
-    alert seperti gambar berikut.
+  * Bukalah browser lalu ketikkan **localhost:4200/aplikasi-produk**, kemudian klik titik tiga disebelah kanan dan klik pada **Delete** maka akan muncul 
+    tampilan atau alert seperti gambar berikut.
 
-    ![35](https://user-images.githubusercontent.com/62317240/88407548-749b2a00-cdfc-11ea-9c25-3229485c5cf6.PNG)
+    ![31](https://user-images.githubusercontent.com/62317240/88487692-840fa400-cfb1-11ea-8f87-98cbacf224b8.PNG)
+
+## Membuat Rest-Api Menggunakan CodeIgniter 4
+   * Membuat **API** menggunakan **Codeigniter 4** Pada tahap ini pastikan PC/Komputer memiliki Apache web service dengan menggunakan aplikasi XAMPP yang 
+     dapat membantu membuat web service dengan mudah.
+
+   * Untuk menampilkan data server buatlah database. Untuk melakukan hal ini, buatlah data dummy pada MySQL database. Buka aplikasi **phpMyAdmin** 
+     melalui browser dengan alamat **localhost/phpmyadmin**. Buatlah database baru dengan nama **aplikasi_produk** dan buatlah tabel dengan nama 
+     **admin**.
+
+     ![66](https://user-images.githubusercontent.com/62317240/88489131-aa870c80-cfbc-11ea-8d5d-aa0a6a4af1fe.PNG)
+
+   * Buatlah data sample dengan mengeksekusi kode **SQL** berikut **INSERT INTO aplikasi_produk.admin (id, nama, merek, kode_produk, harga, 
+     tgl_kadaluarsa, deskripsi) VALUES (NULL, 'Ristra Med Soap', 'Ristra', 'SKR4189', '45000', '2022-12-22', 'Sabun pembersih wajah dengan formula pH 
+     balanced');**.
+
+     ![67](https://user-images.githubusercontent.com/62317240/88489183-06519580-cfbd-11ea-8ad5-2ff045ea5a87.PNG)
+
+   * Downloadlah Codeigniter 4 jika belum memilikinya, karena saya sudah mendownloadnya maka langsung esktrak folder yang sudah di download dan ganti 
+     nama folder dengan **restapi** dan pindahkan ke dalam folder **xampp/htdocs**.
+
+     ![68](https://user-images.githubusercontent.com/62317240/88488658-eae48b80-cfb8-11ea-8e09-7e18cd64908f.PNG)
+
+   * Aturlah terlebih dahulu koneksi ke databasenya, pada file **app/config/database.php**. Pada database tersebut sesuaikan dengan nama database yang 
+     telah dibuat tadi yaitu **aplikasi_produk**.
+
+     ![69](https://user-images.githubusercontent.com/62317240/88488779-ae655f80-cfb9-11ea-9e9c-66e53ee67620.PNG)
+
+   * Kemudian ubah nama file **env** menjadi **.env** dan ubah juga pada bagian **CI_ENVIRONMENT = production** menjadi **CI_ENVIRONMENT = development** 
+     untuk mengetahui error pada saat proses koneksi.
+
+     ![70](https://user-images.githubusercontent.com/62317240/88488830-33e90f80-cfba-11ea-87c2-7636429b99a7.PNG)
+
+   * Kemudian buatlah file dengan nama **aplikasiprodukModel.php** pada folder **app/Models** seperti di bawah ini sesuaikan dengan isi tabel yang telah 
+     dibuat sebelumnya.
+
+     ![71](https://user-images.githubusercontent.com/62317240/88490698-95fc4180-cfc7-11ea-854b-6843c19af65c.PNG)
+
+   * Selanjutnya membuat file pada folder **Controller** dengan nama file **produk.php**. Pada restful api ini memuat fungsi **get/produk**, 
+     **get/produk/{id}**, **post/produk**, **put/produk/{id}**, dan **delete/produk/{id}**.
+
+     ![72](https://user-images.githubusercontent.com/62317240/88490084-3a2fb980-cfc3-11ea-8fc2-3bb088c679e2.PNG)
+     
+     ![73](https://user-images.githubusercontent.com/62317240/88490087-3c921380-cfc3-11ea-9b78-f90a218a77f1.PNG)
+
+     ![74](https://user-images.githubusercontent.com/62317240/88490090-3d2aaa00-cfc3-11ea-93bf-0b6bc32acc5f.PNG)
+
+     ![75](https://user-images.githubusercontent.com/62317240/88490091-3e5bd700-cfc3-11ea-8669-4fda6096e98e.PNG)
+
+   * Kemudian kita akan melakukan konfigurasi file **app/Config/Routes.php** menjadi seperti berikut.
+
+     * Sebelum
+
+       ![76](https://user-images.githubusercontent.com/62317240/88490199-0a34e600-cfc4-11ea-982e-57f72dee24a8.PNG)
+
+     * Sesudah
+
+       ![77](https://user-images.githubusercontent.com/62317240/88490247-6bf55000-cfc4-11ea-996c-5e1916780fe0.PNG)
+
+   * Sebelum melakukan testing bukalah **CMD** terlebih dahulu, lalu masuk ke dalam folder **xampp\htdocs\restapi** kemudian ketikkan perintah **php 
+     spark serve** untuk menjalankan CI4 dan mendeteksi error pada isi kodingan di **restapi**.
+
+     ![78](https://user-images.githubusercontent.com/62317240/88490844-86c9c380-cfc8-11ea-92f5-b9ec55cc38d9.PNG)
+
+   * Lalu cek pada browser dengan mengetikkan **localhost:8080/produk** jika muncul seperti berikut maka koneksi berhasil.
+
+     ![79](https://user-images.githubusercontent.com/62317240/88490860-b5479e80-cfc8-11ea-88e9-0b7a8cf928d3.PNG)
+
+   * Selanjutnya kita akan melakukan testing melalui aplikasi **POSTMAN**, jika belum mempunyai maka downloadlah terlebih dahulu pada link 
+     **https://www.postman.com** dan sesuaikan dengan versi PC.
+
+     * Pertama kita akan menampilkan seluruh isi database dengan menggunakan **GET**. Apabila muncul tampilan seperti berikut maka status berhasil.
+
+       ![80](https://user-images.githubusercontent.com/62317240/88490995-8c73d900-cfc9-11ea-9736-b794df5c63df.PNG)
+
+     * Kedua kita akan menampilkan data dari database sesuai **id** yang dipilih, karena di langkah sebelumnya isi table databasenya hanya satu data maka 
+       bisa menambahkan 1-2 data baru lagi guna untuk mengetes koneksi. Apabila muncul tampilan seperti berikut maka status berhasil.
+
+       
+
+       
+
+       
+
+     
+
+
+     
+
+     
+     
+     
+
+     
+
+
 
 
     
