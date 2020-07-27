@@ -333,15 +333,61 @@
    * Selanjutnya kita akan melakukan testing melalui aplikasi **POSTMAN**, jika belum mempunyai maka downloadlah terlebih dahulu pada link 
      **https://www.postman.com** dan sesuaikan dengan versi PC.
 
-     * Pertama kita akan menampilkan seluruh isi database dengan menggunakan **GET**. Apabila muncul tampilan seperti berikut maka status berhasil.
+     * Pertama kita akan menampilkan seluruh isi database dengan menggunakan **GET**. Ketikan URL berikut pada kolom URL Postman 
+       **https://localhost:8080/produk**, pilih **method GET**, kemudian klik tombol **Send**. Apabila muncul tampilan seperti berikut maka status 
+       berhasil.
 
        ![80](https://user-images.githubusercontent.com/62317240/88490995-8c73d900-cfc9-11ea-9736-b794df5c63df.PNG)
 
      * Kedua kita akan menampilkan data dari database sesuai **id** yang dipilih, karena di langkah sebelumnya isi table databasenya hanya satu data maka 
-       bisa menambahkan 1-2 data baru lagi guna untuk mengetes koneksi. Apabila muncul tampilan seperti berikut maka status berhasil.
+       bisa menambahkan 1-2 data baru lagi guna untuk mengetes koneksi. Ketikan URL berikut pada kolom URL Postman 
+       **https://localhost:8080/produk/3**, pilih **method POST**, kemudian klik tombol **Send**Apabila muncul tampilan seperti berikut maka status 
+       berhasil.
+
+       ![81](https://user-images.githubusercontent.com/62317240/88491644-846a6800-cfce-11ea-8956-a95304f4260e.PNG)
+
+     * Ketiga kita akan menampilkan seluruh isi database dengan menggunakan **POST**. Ketikan URL berikut pada kolom URL Postman 
+       **https://localhost:8080/produk** lalu pilih method **POST => Body => form-urlencoded => Masukan KEY dan VALUE =>** dan klik **Send**.Apabila 
+       muncul tampilan seperti berikut maka status berhasil.
+
+       ![82](https://user-images.githubusercontent.com/62317240/88492643-5f79f300-cfd6-11ea-8b5e-30e23544729b.PNG)
+
+     * Kemudian di cek dalam database apakah berhasil terjadi penambahan data. Jika berhasil maka akan bertambah seperti berikut pada baris ke empat.
+
+       ![83](https://user-images.githubusercontent.com/62317240/88492898-4ffba980-cfd8-11ea-8326-11d2f2476c5a.PNG)
+
+     * Selanjutnya akan menampilkan data setelah di update dengan **method PUT**. Ketikan URL berikut pada kolom URL Postman 
+       **https://localhost:8080/produk/1** lalu pilih method **PUT => Body => form-urlencoded => Masukan KEY dan VALUE =>** dan klik **Send**. Maka akan 
+       muncul tampilan seperti berikut dengan mengupdate data yang ber id = 1.
+
+       ![84](https://user-images.githubusercontent.com/62317240/88496836-93f6aa80-cfe8-11ea-8600-24a468016df0.PNG)
+
+     * Kemudian di cek dalam database apakah berhasil terjadi pengubahan data. Jika berhasil maka akan bertambah seperti berikut pada baris ke satu.
+
+       ![85](https://user-images.githubusercontent.com/62317240/88497004-239c5900-cfe9-11ea-9ec8-63368f23ac40.PNG)
+
+     * Terakhir kita akan menampilkan data setelah di hapus dengan **method DELETE**. Ketikan URL berikut pada kolom URL Postman 
+       **https://localhost:8080/produk/3** lalu pilih method **DELETE**, kemudian klik **Send**.
+
+       ![86](https://user-images.githubusercontent.com/62317240/88497423-80e4da00-cfea-11ea-9d2d-ff73cb4a64b5.PNG)
+
+     * Kemudian di cek dalam database apakah berhasil terjadi penghapusan data. Jika berhasil maka akan berkurang satu data dimana data yang dihapus 
+       adalah data yang ber id = 3.
+
+       ![87](https://user-images.githubusercontent.com/62317240/88497517-ce614700-cfea-11ea-997c-81803eb7b57c.PNG)
+
+## Mengatur Koneksi HTTP Angular
+
+   * Pertama kita akan memasang modul HTTP pada file app.module.ts, seperti berikut ini.
+
+     
 
        
 
+       
+
+
+       
        
 
        
