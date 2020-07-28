@@ -378,9 +378,115 @@
 
 ## Mengatur Koneksi HTTP Angular
 
-   * Pertama kita akan memasang modul HTTP pada file app.module.ts, seperti berikut ini.
+   * Pertama, kita perlu untuk memasang modul HTTP pada file **app.module.ts** seperti tampak pada kode berikut.
 
+     ![88](https://user-images.githubusercontent.com/62317240/88636688-75c1a500-d0e3-11ea-941f-77f3c030fa8f.PNG)
+
+   * Berikutnya adalah membuat file **api.service.ts** dengan menjalankan perintah **ng g service api** melalui **CMD**.
+
+     ![89](https://user-images.githubusercontent.com/62317240/88636967-c46f3f00-d0e3-11ea-947a-3fe6dd917eae.PNG)
+
+   * Perintah **ng g service api** akan menciptakan dua file yaitu **api.service.spec.ts** dan **api.service.ts**. Ketikkan kode berikut ini pada file 
+     **api.service.ts**.
+
+     ![90](https://user-images.githubusercontent.com/62317240/88637123-f54f7400-d0e3-11ea-986a-4d5269517535.PNG)
+
+   * Membuat fungsi pada file **api.service.ts**. Perhatikan kode berikut.
+
+     ![91](https://user-images.githubusercontent.com/62317240/88637231-1b751400-d0e4-11ea-94b2-ddf8c2042e58.PNG)
+
+   * Setelah itu, memanggil data pada server melalui komponen file **aplikasi-produk.component.ts**. Tambahkan kode berikut ini pada file 
+     **aplikasi-produk.component.ts**.
+
+    ![92](https://user-images.githubusercontent.com/62317240/88637443-5bd49200-d0e4-11ea-9180-92abce5221b4.PNG)
+
+   * Jalankan aplikasi Angular dan periksa halaman console pada browser, pastikan XAMPP sudah di start dan ketikkan **Ctrl+Shift+I** untuk membuka 
+     console. Fokus pada bagian Network dan ketika **Ctrl+R** lalu klik pada bagian status jika sukses maka akan muncul tulisan **OK** dan perhatikan 
+     gambar berikut.
+
+     ![93](https://user-images.githubusercontent.com/62317240/88638647-f7b2cd80-d0e5-11ea-822e-cbc78e048cc4.png)
+
+* **Menampilkan Data pada Aplikasi Angular**
+  * Update file **api.service.ts** sehingga menjadi seperti kode berikut.
+
+    ![94](https://user-images.githubusercontent.com/62317240/88641079-e9b27c00-d0e8-11ea-94eb-c0500b17f3cb.PNG)
+
+  * Update file **aplikasi-produk.component.ts** seperti berikut.
+
+    ![95](https://user-images.githubusercontent.com/62317240/88639489-0c439580-d0e7-11ea-98ff-04d94e3a2c62.PNG)
+
+  * Jalankan aplikasi Angular dan periksa apakah data produk yang disediakan oleh API Codeigniter sudah tesedia dengan memeriksa Network pada Browser 
+    seperti langkah sebelumnya. Karena pada database data sementara saya hapus dan disisakan satu data maka yang muncul hanya satu data seperti berikut.
+
+    ![96](https://user-images.githubusercontent.com/62317240/88650665-21262600-d0f3-11ea-996a-af05ef43b8db.PNG)
+
+  * Update file **aplikasi-produk.component.html** sehingga seperti pada kode berikut.
+
+    ![97](https://user-images.githubusercontent.com/62317240/88653045-bfb38680-d0f5-11ea-9a8c-a44f0f5d651f.PNG)
+
+  * Bukalah browser lalu ketikkan **localhost:4200/aplikasi-produk**, pastikan project sudah di ng serve di CMD untuk menjalankannya maka akan muncul 
+    tampilan seperti gambar berikut.
+ 
+    ![98](https://user-images.githubusercontent.com/62317240/88655054-66008b80-d0f8-11ea-88fe-645ab8716007.PNG)
+
+* **Menambahkan Data Baru**
+  * Buka kembali file **api.service.ts** dan sesuaikan kode sehingga menjadi seperti dibawah ini.
+
+    ![99](https://user-images.githubusercontent.com/62317240/88674044-8427b500-d113-11ea-8b58-cce4f0ec6c6a.PNG)
+
+  * Buka file **tambah-produk.component.ts**. Sesuaikan kode terhadap penambahan kode berikut.
+
+    ![100](https://user-images.githubusercontent.com/62317240/88656297-45d1cc00-d0fa-11ea-8bc1-7c932ad24210.PNG)
+
+  * Buka file **tambah-produk.component.html** dan sesuaikan sehigga kode menjadi seperti berikut.
+    
+    ![101](https://user-images.githubusercontent.com/62317240/88656855-26876e80-d0fb-11ea-90ef-8b5ac87f9e00.PNG)
+
+* **Membuat List Daftar Alamat Otomatis Diperbarui**
+  * Buka file **aplikasi-produk.component.ts** dan sesuaikan kode menjadi seperti dibawah ini.
+
+    ![102](https://user-images.githubusercontent.com/62317240/88657814-abbf5300-d0fc-11ea-9dc8-30e262109a71.PNG)
+
+* **Menampilkan dan Memperbarui Data**
+  * Sesuaikan trigger pada tombol yang membuka dialog detail data pada file **aplikasi-produk.component.html**.
+
+    ![103](https://user-images.githubusercontent.com/62317240/88658943-7d427780-d0fe-11ea-97f5-6d04e12066e0.PNG)
+
+  * Buka file **aplikasi-produk.component.ts** dan sesuaikan kode dengan kode berikut.
+    
+    ![104](https://user-images.githubusercontent.com/62317240/88659480-50429480-d0ff-11ea-8938-a0a24342caec.PNG)
+
+  * Buka file **detail-produk.component.ts** dan sesuaikan kode menjadi seperti berikut.
      
+    ![105](https://user-images.githubusercontent.com/62317240/88661453-baa90400-d102-11ea-859c-6606623eb85b.PNG)
+
+  * Buka file **detail-produk.component.html**dan sesuaikan kode menjadi seperti berikut ini.
+
+    ![106](https://user-images.githubusercontent.com/62317240/88661529-d9a79600-d102-11ea-9e06-d2777baf9f41.PNG)
+
+  * Sesuaikan file **tambah-produk.component.ts** menjadi seperti di bawah ini.
+
+    ![108](https://user-images.githubusercontent.com/62317240/88672875-2a72bb00-d112-11ea-8b77-317a4f186c2a.PNG)
+
+  * Sesuaikan kode pada file **aplikasi-produk.component.ts** menjadi seperti berikut ini.
+
+    ![109](https://user-images.githubusercontent.com/62317240/88664279-0d84ba80-d107-11ea-8730-99e0aaa215e7.PNG)
+
+* **Menghapus Data**
+  * Untuk menambahkan fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada file **aplikasi-produk.component.ts**. Sesuaikan kode sehigga 
+    menjadi seperti berikut.
+
+    ![110](https://user-images.githubusercontent.com/62317240/88665223-820c2900-d108-11ea-9250-714464df362d.PNG)
+
+  * Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data dengan kode berikut.
+
+    <mat-menu #menu="matMenu"> 
+    <button mat-menu-item (click)="detailProduk(item)">Detail</button>
+    <button mat-menu-item (click)="editProduk(item)">Edit</button>
+    <button mat-menu-item (click)="konfirmasiHapus(item.id)">Delete</button>
+
+    ![111](https://user-images.githubusercontent.com/62317240/88665921-8e44b600-d109-11ea-82a7-e764a48b717a.PNG)
+
 
        
 
